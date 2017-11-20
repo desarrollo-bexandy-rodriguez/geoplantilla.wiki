@@ -1,24 +1,23 @@
-**Archivo:**
-wp-content/plugins/wyz-toolkit/templates-and-shortcodes/js/map-cluster.js
-**Objeto de la Modificacion:**
-* Recibe los datos por ajax y los renderiza en el front-end
-**Funcion modificada:**
+**Archivo:**  
+wp-content/plugins/wyz-toolkit/templates-and-shortcodes/js/map-cluster.js  
+**Objeto de la Modificacion:**  
+* Recibe los datos por ajax y los renderiza en el front-end  
+**Funcion modificada:**  
 * updateMap() linea 159 - Se elimina el size predeterminado de los iconos, para que tomen el tamaño del marker
 * updateBusinnesList() linea 445 - Se agregan clases y div necesarios para estilo plantilla listable en clubs
  
-
-**Archivo:**
-wp-content/plugins/wyz-toolkit/templates-and-shortcodes/js/single-business-map.js
-**Objeto de la Modificacion:**
-Prueba para cambiar el marker(no implementada)
-**Funcion modificada:**
+**Archivo:**  
+wp-content/plugins/wyz-toolkit/templates-and-shortcodes/js/single-business-map.js  
+**Objeto de la Modificacion:**  
+Prueba para cambiar el marker(no implementada)  
+**Funcion modificada:**  
 * wyz_load_map() linea 89
 
-**Archivo:**
-wp-content/plugins/wyz-toolkit/businesses-and-offers/businesses/business-post.php
-**Objeto de la Modificacion:**
-* Aca es donde se modifica el estilo de los div de los clubs en el listado
-**Funcion modificada**
+**Archivo:**  
+wp-content/plugins/wyz-toolkit/businesses-and-offers/businesses/business-post.php  
+**Objeto de la Modificacion:**  
+* Aca es donde se modifica el estilo de los div de los clubs en el listado  
+**Funcion modificada**  
 * wyz_get_business_header() linea 465
 * wyz_get_business_content() linea 507
 * wyz_get_business_footer() linea 543
